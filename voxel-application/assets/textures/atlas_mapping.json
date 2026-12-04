@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "columns": 4,
+  "rows": 4,
+  "row_zero_is_top": true,
+  "tiles": {
+    "stone":      { "column": 0, "row": 0 },
+    "basalt":     { "column": 1, "row": 0 },
+    "crystal":    { "column": 2, "row": 0 },
+    "soil":       { "column": 3, "row": 0 },
+
+    "grass_top":  { "column": 0, "row": 1 },
+    "dirt":       { "column": 1, "row": 1 },
+    "grass_side": { "column": 2, "row": 1 },
+    "sand":       { "column": 3, "row": 1 },
+
+    "water":      { "column": 0, "row": 2 }
+  }
+}

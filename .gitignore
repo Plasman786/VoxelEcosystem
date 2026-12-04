@@ -1,0 +1,58 @@
+# CMake build trees and generated build metadata
+/build*/
+/build-*/
+/cmake-build-*/
+**/build/
+**/build-*/
+**/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+compile_commands.json
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+*.pdb
+*.ilk
+
+# Runtime worlds and generated chunk data
+/worlds/
+**/worlds/
+
+# Installer backups and local backup copies
+/backups/
+**/backups/
+*.orig
+*.before-stage*
+/*.patch
+
+# Logs, dumps and temporary files
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+core
+core.*
+
+# IDE / editor state
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example

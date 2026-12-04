@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "block_catalogue_version": 1,
+  "blocks": [
+    { "id": 0, "name": "air",     "solid": false, "opaque": false, "render_class": "none",       "faces": {} },
+    { "id": 1, "name": "stone",   "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "all": "stone" } },
+    { "id": 2, "name": "basalt",  "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "all": "basalt" } },
+    { "id": 3, "name": "crystal", "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "all": "crystal" } },
+    { "id": 4, "name": "soil",    "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "all": "soil" } },
+    { "id": 5, "name": "grass",   "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "top": "grass_top", "bottom": "dirt", "side": "grass_side" } },
+    { "id": 6, "name": "sand",    "solid": true,  "opaque": true,  "render_class": "opaque",     "faces": { "all": "sand" } },
+    { "id": 7, "name": "water",   "solid": false, "opaque": false, "render_class": "transparent", "faces": { "all": "water" } }
+  ]
+}
